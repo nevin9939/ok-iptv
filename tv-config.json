@@ -1,0 +1,43 @@
+{
+  "epg": "http://epg.51zmt.top:8000/e.xml",
+  "sites": [
+    {
+      "key": "feikuai",
+      "name": "飞快TV",
+      "type": 1,
+      "api": "https://feikuai.in/api.php/provide/vod?ac=detail",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playUrl": "",
+      "categories": [
+        "电影",
+        "剧集",
+        "综艺",
+        "动漫",
+        "短剧",
+        "记录"
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "name": "CCTV全",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "IPv6备用",
+      "type": 0,
+      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "卫视多",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "playerType": 1
+    }
+  ]
+}
